@@ -113,9 +113,15 @@ const items = [
     colours: "Black",
     panels: ["K"],
   },
+  {
+    name: "Rope",
+    category: "ropes",
+    type: "ID card rope",
+    description: "For creating custom ID cards.",
+  }
 ];
 
-const categories = ["All", "Printers", "Ribbons"];
+const categories = ["All", "Printers", "Ribbons", "ropes",];
 
 const PANEL_STYLE = {
   Y: "bg-[#FFD400] text-black",

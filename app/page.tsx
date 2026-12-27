@@ -164,11 +164,11 @@ export default function HomePage() {
         {/* About */}
         <section className="mx-auto max-w-6xl px-6 py-14 md:py-20">
           <div className="grid gap-8 md:grid-cols-3 md:gap-12">
-            <h2 className="text-2xl font-bold leading-tight tracking-tight md:text-3xl">
+        
+          <div className="space-y-5 leading-relaxed text-[#4A5560] md:col-span-2">
+                <h2 className="text-2xl font-bold leading-tight tracking-tight md:text-3xl">
               Trusted ID card printing solutions since 2009
             </h2>
-
-            <div className="space-y-5 leading-relaxed text-[#4A5560] md:col-span-2">
               <p className="text-lg text-[#10151C]">
                 Since 2009, we have supplied ID card printers and identification
                 solutions to banks, oil &amp; gas companies, HMOs, government
@@ -188,6 +188,18 @@ export default function HomePage() {
                 card printing solution.
               </p>
             </div>
+<Group className="mt-6 max-w-sm">
+  <Item className="group relative aspect-square overflow-hidden rounded-2xl">
+    <Image
+      src="/Images/homepage.jpeg"
+      alt="A man in a purple shirt and tie working on a laptop at his desk"
+      fill
+      sizes="(min-width: 768px) 350px, 100vw"
+      className="object-cover transition duration-500 group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+    />
+  </Item>
+  </Group>
+           
           </div>
         </section>
 
