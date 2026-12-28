@@ -21,16 +21,17 @@ function page() {
                       {/* Portrait frame so faces and groups are not cropped */}
                       <div className="relative aspect-[3/4] overflow-hidden bg-[#F2F4F5]">
                         <Image
-                          src="/Images/gallery1.png"
+                          src="/Images/gallery1.jpeg"
                             alt="Gallery Image"
                           fill
                           sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
                           className="object-cover transition duration-500 group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
                         />
                       </div>
-                      {/* <figcaption className="border-t-4 mb-4 border-[#FFC400] p-3 text-xs leading-snug text-[#4A5560] sm:text-sm">
-                        {p.caption}
-                      </figcaption> */}
+                     
+                     <figcaption className="border-t-4 mb-4 border-[#FFC400] p-3 text-xs leading-snug text-[#4A5560] sm:text-sm">
+                        the ropes hang on the bill board   
+                      </figcaption>
                     </figure>
                
               </ul>
