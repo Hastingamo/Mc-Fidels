@@ -59,6 +59,7 @@ const featured = [
 
 const clients = [
   "Access Bank Plc",
+  "Tai Solarin Federal University of Education",
   "Shell Petroleum Development Company",
   "Honeywell Oil & Gas",
   "Niger Delta Petroleum Development Company",

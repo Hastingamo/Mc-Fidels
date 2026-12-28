@@ -38,6 +38,7 @@ const team = [
 
 const clients = [
   "Access Bank Plc",
+  "Tai Solarin Federal University of Education",
   "Shell Petroleum Development Company (SPDC)",
   "Honeywell Oil & Gas",
   "Niger Delta Petroleum Development Company (NDPDC)",
