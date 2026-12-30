@@ -57,7 +57,7 @@ const focusRing =
 
 export default function GalleryPage() {
   return (
-    <main className="text-[#10151C]">
+    <main className="bg-white text-[#10151C]">
       {/* pt-20 / md:pt-28 clears the top navbar. Change them to fit its height. */}
       <header className="bg-[#F2F4F5]">
         <div className="mx-auto max-w-6xl px-6 py-8 md:py-16">

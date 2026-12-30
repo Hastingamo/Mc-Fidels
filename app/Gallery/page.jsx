@@ -3,7 +3,7 @@ import React from 'react'
 
 function page() {
   return (
-    <main className="text-[#10151C]">
+    <main className="bg-white text-[#10151C]">
               <header className="bg-[#F2F4F5]">
         <div className="mx-auto max-w-6xl px-6 py-8 md:py-16">
           <h1 className="text-4xl font-bold leading-tight tracking-tight md:text-5xl">
@@ -30,7 +30,7 @@ function page() {
                       </div>
                      
                      <figcaption className="border-t-4 mb-4 border-[#FFC400] p-3 text-xs leading-snug text-[#4A5560] sm:text-sm">
-                        the ropes hang on the bill board   
+                        showcasing the different types or color of rope you can get from us 
                       </figcaption>
                     </figure>
                

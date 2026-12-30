@@ -113,15 +113,10 @@ const items = [
     colours: "Black",
     panels: ["K"],
   },
-  {
-    name: "Rope",
-    category: "ropes",
-    type: "ID card rope",
-    description: "For creating custom ID cards.",
-  }
+
 ];
 
-const categories = ["All", "Printers", "Ribbons", "ropes",];
+const categories = ["All", "Printers", "Ribbons",];
 
 const PANEL_STYLE = {
   Y: "bg-[#FFD400] text-black",
@@ -147,7 +142,7 @@ function Swatch({ panels, half }) {
       className="absolute inset-0 flex items-center justify-center bg-[#F2F4F5] p-4"
     >
       <div className="flex h-16 w-full max-w-[14rem] overflow-hidden rounded-md">
-        {panels.map((k) => (
+        {panels.map((k) => (  
           <span
             key={k}
             className={`flex items-center justify-center text-xs font-bold ${
@@ -171,7 +166,7 @@ export default function ProductCatalog() {
       : items.filter((item) => item.category === selectedCategory);
 
   return (
-    <main className="text-[#10151C]">
+    <main className="bg-white text-[#10151C]">
       {/* pt-20 / md:pt-28 clears the top navbar. Change them to fit its height. */}
       <header className="bg-[#F2F4F5]">
         <div className="mx-auto max-w-6xl px-6 py-8 md:py-16">
